@@ -41,5 +41,7 @@ Work I have contributed to at World Linkup and for clients includes Linkup CRM, 
 
 - Website: [nrnaim.com](https://nrnaim.com)
 - X: [@naim_rahman_](https://x.com/naim_rahman_)
-- LinkedIn: [naimx-rahman](https://www.linkedin.com/in/naimx-rahman/)
+- LinkedIn: [naimrahmanx](https://www.linkedin.com/in/naimrahmanx/)
 - Instagram: [@_Naim_Rahman](https://www.instagram.com/_Naim_Rahman)
+
+- YouTube: [@NaimRahmanX](https://www.youtube.com/@NaimRahmanX)
