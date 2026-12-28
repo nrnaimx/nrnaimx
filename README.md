@@ -28,7 +28,7 @@ Developer & IT Specialist at World Linkup, BSc EEE student at Dhaka Internationa
 
 ## Client & World Linkup Work
 
-Work I have contributed to at World Linkup and for clients includes Linkup CRM, Linkup Higher Study, Linkup Mart, NT Global KSA, the World Linkup website, and Nuvo Windows & Doors. Client source code is private.
+Work I have contributed to at World Linkup and for clients includes Linkup CRM, Linkup Higher Study, Linkup Mart, NT Global KSA, and the World Linkup website. Client source code is private.
 
 ## Tech Stack
 
@@ -45,3 +45,7 @@ Work I have contributed to at World Linkup and for clients includes Linkup CRM, 
 - Instagram: [@_Naim_Rahman](https://www.instagram.com/_Naim_Rahman)
 
 - YouTube: [@NaimRahmanX](https://www.youtube.com/@NaimRahmanX)
+
+---
+
+Made by [Naim Rahman](https://www.nrnaim.com)
